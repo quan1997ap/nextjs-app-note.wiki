@@ -15,6 +15,6 @@
 
      <div className={ y['red'] }>
   ```
-![image](https://github.com/quan1997ap/nextjs-app-note/assets/38683698/58329faf-cbdb-401e-99c5-fb42f8b27835)
+![image](https://github.com/quan1997ap/nextjs-app-note/assets/38683698/3fcf3497-d3ac-4906-84cc-07255d621549)
 
 ## 3. Sass
