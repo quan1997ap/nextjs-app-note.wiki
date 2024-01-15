@@ -1,10 +1,10 @@
-1. Global CSS
+## 1. Global CSS
  + file css name:  **app.css**
   ```
      @import '@/styles/app.css'
      <div className='red'>
   ```
-2. CSS Modules
+## 2. CSS Modules
   + Tự sinh id cho class để tránh trùng lặp => Không bị ghi đè class
   + file css name ( thêm .module ):  **app.module.css**
   ```
@@ -15,4 +15,6 @@
 
      <div className={ y['red'] }>
   ```
-3. Sass
+![image](https://github.com/quan1997ap/nextjs-app-note/assets/38683698/58329faf-cbdb-401e-99c5-fb42f8b27835)
+
+## 3. Sass
